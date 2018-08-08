@@ -1,4 +1,4 @@
-`heuristic-pitch-finding` is comprised by two separate Rodan jobs.
+`heuristic-pitch-finding` adds two Rodan jobs
 
 ---
 
