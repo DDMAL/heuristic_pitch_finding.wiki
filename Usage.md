@@ -38,7 +38,7 @@ Given a `JSOMR` file that contains `page` and `staves`, and a classified [`gamer
 **JSOMR** - a [`JSOMR`](JSOMR) file that contains `page` and `staves`\
 This will be the output of a Miyao Staff Finding job. It is not possible to run pitch finding without first running staff finding.
 
-**Classified Components** - A classified GameraXML file
+**Classified Components** - A classified GameraXML file\
 The classification spec used does not have any effect on pitch finding.
 
 ### Outputs
