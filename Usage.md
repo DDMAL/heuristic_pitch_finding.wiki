@@ -10,7 +10,7 @@ Given an image, this job identifies horizontal lines and then does its best to i
 For convenience, the input accepts rgb, greyscale, or one-bit .png images. All images are binarized before staff finding so the input type does not have an effect.
 
 ### Outputs
-**JSOMR** - a [`JSOMR`](JSOMR) file that contains `page` and `staves`
+**JSOMR** - a [`JSOMR`](https://github.com/DDMAL/JSOMR2MEI/wiki/JSOMR) file that contains `page` and `staves`
 
 ### Settings
 **Number of Lines** -  the number of lines per staff\
@@ -35,14 +35,14 @@ This only becomes a problem for the pitch finding algorithm which requires that 
 Given a `JSOMR` file that contains `page` and `staves`, and a classified [`gamera_xml`](https://gamera.informatik.hsnr.de/docs/gamera-docs/xml_format.html) file, this job calculates the pitch information for each glyph and outputs a `JSOMR` file that contains `glyphs`, `page` and `staves`.
 
 ### Inputs
-**JSOMR** - a [`JSOMR`](JSOMR) file that contains `page` and `staves`\
+**JSOMR** - a [`JSOMR`](https://github.com/DDMAL/JSOMR2MEI/wiki/JSOMR) file that contains `page` and `staves`\
 This will be the output of a Miyao Staff Finding job. It is not possible to run pitch finding without first running staff finding.
 
 **Classified Components** - A classified GameraXML file\
 The classification spec used does not have any effect on pitch finding.
 
 ### Outputs
-**JSOMR** - a [`JSOMR`](JSOMR) file that contains `glyphs`, `page` and `staves`\
+**JSOMR** - a [`JSOMR`](https://github.com/DDMAL/JSOMR2MEI/wiki/JSOMR) file that contains `glyphs`, `page` and `staves`\
 The pitch of each glyph corresponds to the y-position of the leftmost piece of the glyph. This means that for a complex neume shape, the pitch will be for its initial neume component. Relative pitches for multi-pitch glyphs will be calculated during mei generation.
 
 ### Settings

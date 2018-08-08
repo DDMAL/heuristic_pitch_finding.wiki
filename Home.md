@@ -7,5 +7,4 @@ Heuristic pitch finding for square note notation as a job in the workflow builde
 Table of Contents
 
 [Installation](Installation)\
-[JSOMR](JSOMR)
 [Usage](Usage)
