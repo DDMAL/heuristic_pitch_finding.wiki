@@ -19,6 +19,7 @@ All JSOMR files contain one or several of the following keyword sections.
 Each element contains `glyph` and `pitch` keywords as shown. `glyph` is generated from a GameraXML image, while `pitch` is constructed through the pitch finding process.
 
 `glyph` keywords
+
 | Keyword   | Meaning |
 |-----------|---------|
 | "nrows"   | glyph height in pixels |
@@ -29,6 +30,7 @@ Each element contains `glyph` and `pitch` keywords as shown. `glyph` is generate
 | "name"    | class name |
 
 `pitch` keywords
+
 | Keyword   | Meaning |
 |-----------|---------|
 | "strt_pos"| on which line/space is this glyph |
