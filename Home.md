@@ -4,3 +4,9 @@ Heuristic staff and pitch finding for square note notation as a job in the workf
 
 ---
 
+Table of Contents
+
+[Installation]()
+[Pre-requesites]()
+[Usage]()
+[Settings]()
