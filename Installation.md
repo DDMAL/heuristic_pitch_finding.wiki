@@ -1,13 +1,19 @@
 ## Prereq
 
-Before installing, ensure that the latestest version of [`rodan-docker`](https://github.com/DDMAL/rodan-docker) has been cloned locally, built, and installed.
+Heuristic Pitch Finding is deployed as a Rodan [Job Package](https://github.com/DDMAL/Rodan/wiki/Write-a-Rodan-job-package). Before installing, ensure that the latestest version of [`rodan-docker`](https://github.com/DDMAL/rodan-docker) has been cloned locally, built, and installed.
 
 ## Installing into rodan-docker
 
-1. Clone this directory into a new folder inside the jobs folder like so: `rodan_docker/jobs/heuristic-pitch-finding`
-2. If one does not already exist, create a python file called `settings.py` in the rodan folder like so: `rodan_docker/rodan/code/rodan/rodan/settings.py`
-3. Copy and paste the contents of `rodan_docker/rodan/code/settings.py.development` into `settings.py`
-4. Add the path to this folder in the Rodan Job Package registration in the `settings.py` file. This should look something like the following
+1. Clone this directory into `/path/to/rodan_docker/jobs/heuristic-pitch-finding`
+2. In `/path/to/rodan_docker/docker-compose.job-dev.yml`, add the reference to volumes like so:
+``` python
+    volumes:
+     - ./jobs/settings.py:/code/rodan/rodan/settings.py
+     - ./jobs/heuristic-pitch-finding/rodan_job:/code/rodan/rodan/jobs/heuristic-pitch-finding
+```
+3. If one does not already exist, create a python file called `settings.py` in the rodan jobs folder like so: `/path/to/rodan_docker/jobs/settings.py`
+4. Copy and paste the contents of `settings.py.job_development` into `settings.py`
+5. Add this package path to the Rodan Job Package registration in the `settings.py` file. This should look something like the following
 ``` python
 RODAN_JOB_PACKAGES = (
   "rodan.jobs.job1",
@@ -16,15 +22,9 @@ RODAN_JOB_PACKAGES = (
   "rodan.jobs.heuristic-pitch-finding",
 )
 ```
-5. In `rodan_docker/docker-compose.job-dev.yml`, add the reference to volumes like so
-``` python
-    volumes:
-     - ./jobs/settings.py:/code/rodan/rodan/settings.py
-     - ./jobs/heuristic-pitch-finding/rodan_job:/code/rodan/rodan/jobs/heuristic-pitch-finding
-```
- 
- ## Did it work?
+
+## Did it work?
 
 Launch docker by running run `docker-compose -f docker-compose.yml -f docker-compose.rodan-dev.yml up`.
 
-If the job was installed correctly, rodan will migrate the changes to its job list. Simply open up any workflow from any project, add a new job, and `Heuristic Pitch Finding` and `Miyao Staff Finding` should both now be among the populated jobs. 
+If the job was installed correctly, rodan will automatically migrate the changes. Simply open up any workflow from any project, add a new job, and `Heuristic Pitch Finding` and `Miyao Staff Finding` should both now be listed jobs. 
