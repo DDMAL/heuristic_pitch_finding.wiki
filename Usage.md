@@ -11,5 +11,5 @@ The input should be an image of staves. For convenience, the input accepts rgb, 
 This property determines the number of lines the Miyao staff finding algorithm will expect to form a single staff. A value of 0 allows the algorithm to automatically determine this number, although it is unrecommended if the number is known and consistent among all lines. 
 
 | Type    | Min | Max | Default |
-|---------|-----|-----|---------|
-| Integer |   0 |   8 |     4   |
+|:-------:|:---:|:---:|:-------:|
+| Integer |  0  |  8  |    4    |
