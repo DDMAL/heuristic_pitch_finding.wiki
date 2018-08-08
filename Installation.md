@@ -25,5 +25,6 @@ RODAN_JOB_PACKAGES = (
  
  ## Did it work?
 
-Launch docker by running run `docker-compose -f docker-compose.yml -f docker-compose.rodan-dev.yml up`.\
+Launch docker by running run `docker-compose -f docker-compose.yml -f docker-compose.rodan-dev.yml up`.
+
 If the job was installed correctly, rodan will migrate the changes to its job list. Simply open up any workflow from any project, add a new job, and `Heuristic Pitch Finding` and `Miyao Staff Finding` should both now be among the populated jobs. 
