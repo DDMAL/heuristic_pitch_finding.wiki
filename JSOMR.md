@@ -14,9 +14,10 @@ All JSOMR files contain one or several of the following keyword sections.
 }
 ```
 
-## Sections
 ---
-**`glyphs`** - an array of glyph properties\
+###`glyphs`
+An array of glyph properties
+
 Each element contains `glyph` and `pitch` keywords as shown. `glyph` is generated from a GameraXML image, while `pitch` is constructed through the pitch finding process.
 
 The `JSOMR` output of Heuristic Pitch Finding will contain this section. 
@@ -28,12 +29,12 @@ The `JSOMR` output of Heuristic Pitch Finding will contain this section.
 | "name"    | class name |
 | "state"   | state from classifier (`AUTO`, `MANUAL`, `UNCLASSIFIED`)|
 
-`pitch` keywords
+**`pitch` keywords**
 
 | Keyword   | Meaning |
 |-----------|---------|
 | "clef"    | which clef type determines this glyph's pitch |
-| "clef_pos"| on which line/space is this glyph's clef |
+| "clef_pos"| on which line is this glyph's clef |
 | "note"    | name of pitch |
 | "octave"  | octave of pitch |
 | "offset"  | ulx of this glyph |
@@ -90,7 +91,8 @@ The `JSOMR` output of Heuristic Pitch Finding will contain this section.
 
 ---
 
-**`page`** - attributes of the original image
+###`page`
+Attributes of the original image
 
 The `JSOMR` output of Miyao Staff Finding will contain this section. 
 
@@ -108,7 +110,8 @@ The `JSOMR` output of Miyao Staff Finding will contain this section.
 
 ---
 
-**`staves`** - an array of staff properties
+###`staves`
+An array of staff properties
 
 
 The `JSOMR` output of Miyao Staff Finding will contain this section. 
