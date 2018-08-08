@@ -1,17 +1,16 @@
-`Heuristic Pitch Finding` is comprised by two separate Rodan jobs.
+`heuristic-pitch-finding` is comprised by two separate Rodan jobs.
 
 ---
 
-## `Miyao Staff Finding`
+## Miyao Staff Finding
 Given an image, this job identifies horizontal lines and then does its best to interpret where staff groupings might exist. Then it outputs its findings into a `JSOMR` file.
 
-### Input
+### Inputs
 **Image** - An image of staves\
-For convenience, the input accepts rgb, greyscale, or one-bit .png images, although all images are binarized so the type does not have an effect.
+For convenience, the input accepts rgb, greyscale, or one-bit .png images. All images are binarized before staff finding so the input type does not have an effect.
 
-### Output
-**JSOMR** - A `JSOMR` file that contains `page` and `staves`\
-Read more about the `JSOMR` format [here](JSOMR).
+### Outputs
+**JSOMR** - A [`JSOMR`](JSOMR) file that contains `page` and `staves`
 
 ### Settings
 #### Number of Lines
@@ -32,13 +31,23 @@ This only becomes a problem for the pitch finding algorithm which requires that 
 
 ---
 
-## `Heuristic Pitch Finding`
+## Heuristic Pitch Finding
 Given a `JSOMR` file that contains `page` and `staves`, and a classified [`gamera_xml`](https://gamera.informatik.hsnr.de/docs/gamera-docs/xml_format.html) file, this job calculates the pitch information for each glyph and outputs a `JSOMR` file that contains `glyphs`, `page` and `staves`.
 
 ### Inputs
 **JSOMR** - A `JSOMR` file that contains `page` and `staves`\
-Read more about the `JSOMR` format [here](JSOMR).
+This will be the output of a Miyao Staff Finding job. It is not possible to run pitch finding without first running staff finding.
 
-### Output - JSOMR
-**JSOMR** - A `JSOMR` file that contains `glyphs`, `page` and `staves`\
- Read more about the `JSOMR` format [here](JSOMR).
+**Classified Components** - A classified GameraXML file
+The classification spec used does not have any effect on pitch finding.
+
+### Outputs
+**JSOMR** - A [`JSOMR`](JSOMR) file that contains `glyphs`, `page` and `staves`\
+The pitch of each glyph corresponds to the y-position of the leftmost piece of the glyph. This means that for a complex neume shape, the pitch will be for its initial neume component. Relative pitches for multi-pitch glyphs will be calculated during mei generation.
+
+### Settings
+**Discard Size** - The minimize glyph size to accurately find a pitch for
+
+|  Type   | Min | Max | Default |
+|:-------:|:---:|:---:|:-------:|
+| Integer |  5  |  25 |    12   |
