@@ -12,4 +12,4 @@ This property determines the number of lines the Miyao staff finding algorithm w
 
 | Type    | Min | Max | Default |
 |---------|-----|-----|---------|
-| Integer |  0  |  8  |    4    |
+| Integer |   0 |   8 |     4   |
