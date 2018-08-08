@@ -10,8 +10,7 @@ Given an image, this job identifies horizontal lines and then does its best to i
 The input should be an image of staves. For convenience, the input accepts rgb, greyscale, or one-bit .png images, although all images are binarized so the type does not have an effect.
 
 ### Output
-###### JSOMR
-The output is a `JSOMR` file that contains `page` and `staves`. Read more about the `JSOMR` format [here](JSOMR).
+| JSOMR | The output is a `JSOMR` file that contains `page` and `staves`. Read more about the `JSOMR` format [here](JSOMR).
 
 ### Settings
 #### Number of Lines
