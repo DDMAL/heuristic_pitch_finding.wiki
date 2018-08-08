@@ -6,7 +6,7 @@ A [JSON](http://json-schema.org/) format for temporarily storing [OMR](https://e
 All JSOMR files contain one or several of the following keyword sections.
 
 
-``` json
+```
 {
     "glyphs": {...},
     "page": {...},
