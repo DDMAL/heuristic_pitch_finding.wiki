@@ -47,7 +47,7 @@ The pitch of each glyph corresponds to the y-position of the leftmost piece of t
 
 ### Settings
 **Discard Size** - *The minimize size glyph to accurately find a pitch for*  
-If the height or length a glyph is less than this number of pixels, that glyph is ignored.
+If the height or width of a glyph is less than this number of pixels, that glyph is ignored.
 
 |  Type   | Min | Max | Default |
 |:-------:|:---:|:---:|:-------:|
